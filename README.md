@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ankesh716/java-training/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/ankesh716/java-training/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ankesh716/java-training/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/ankesh716/java-training/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/ankesh716/java-training/tree/master/0042-trapping-rain-water) |
@@ -173,6 +174,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ankesh716/java-training/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ankesh716/java-training/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/ankesh716/java-training/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/ankesh716/java-training/tree/master/0125-valid-palindrome) |
@@ -358,6 +360,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ankesh716/java-training/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/ankesh716/java-training/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ankesh716/java-training/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/ankesh716/java-training/tree/master/0217-contains-duplicate) |
